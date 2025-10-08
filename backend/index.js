@@ -11,7 +11,7 @@ app.use(express.json());
 app.use(cors());
 
 // Database Connection With MongoDB
-mongoose.connect("mongodb+srv://Myusername:^vvrulc2q@mycluster.stkyauo.mongodb.net/e-commerce");
+mongoose.connect("mongodb+srv://visheshdb_user:admin@cluster0.jkrqnzf.mongodb.net/e-commerce");
 
 
 // paste your mongoDB Connection string above with password
